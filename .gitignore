@@ -1,0 +1,8 @@
+*.parquet
+
+*.tfstate
+*.tfstate.*
+**.terraform
+**.terraform.lock.*
+
+google-cloud-sdk/
